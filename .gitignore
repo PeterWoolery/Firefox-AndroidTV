@@ -1,0 +1,22 @@
+# Build & Gradle
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Keystores & secrets (NEVER commit)
+*.jks
+*.keystore
+signing.properties
+
+# Local agent/SDK working files
+.agent/
+.idea/
+*.iml
+.DS_Store
+__pycache__/
+*.pyc

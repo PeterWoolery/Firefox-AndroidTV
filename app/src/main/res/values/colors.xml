@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tv_bg_chrome">#1C1B22</color>
+    <color name="tv_bg_toolbar">#2B2A33</color>
+    <color name="tv_bg_surface">#383742</color>
+    <color name="tv_bg_tab_active">#42414D</color>
+    <color name="tv_bg_tab_inactive">#23222B</color>
+    <color name="tv_accent">#FF7139</color>
+    <color name="tv_focus_ring">#00DDFF</color>
+    <color name="tv_text_primary">#FBFBFE</color>
+    <color name="tv_text_secondary">#CFCFD8</color>
+    <color name="tv_progress">#FF7139</color>
+    <color name="tv_danger">#FF4F5E</color>
+</resources>

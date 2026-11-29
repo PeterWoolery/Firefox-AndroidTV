@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gecko TV Browser</string>
+    <string name="url_hint">Search or enter address</string>
+    <string name="home_url">https://www.google.com</string>
+    <string name="amo_url">https://addons.mozilla.org</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_forward">Forward</string>
+    <string name="btn_reload">Reload</string>
+    <string name="btn_home">Home</string>
+    <string name="btn_new_tab">New Tab</string>
+    <string name="btn_cursor_on">Cursor: ON</string>
+    <string name="btn_cursor_off">Cursor: OFF</string>
+    <string name="btn_desktop_on">Desktop</string>
+    <string name="btn_desktop_off">Mobile</string>
+    <string name="btn_addons">Add-ons</string>
+    <string name="addons_title">Extensions (addons.mozilla.org)</string>
+    <string name="addons_loading">Loading extensions from addons.mozilla.org…</string>
+    <string name="addons_open_amo">Browse addons.mozilla.org</string>
+    <string name="addons_close">Close</string>
+    <string name="addon_install">Install</string>
+    <string name="addon_enable">Enable</string>
+    <string name="addon_disable">Disable</string>
+    <string name="addon_remove">Remove</string>
+    <string name="addon_installed">Installed</string>
+    <string name="addon_disabled">Disabled</string>
+</resources>
